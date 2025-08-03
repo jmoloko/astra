@@ -380,7 +380,7 @@ speech-dispatcher
 libgstreamer-plugins-base1.0-0 
 libdbus-glib-1-2 
 fly-admin-driver 
--libspeechd2 
+libspeechd2 
 gstreamer1.0-libav 
 libgraphene-1.0-0 
 ase-settings-dm 
